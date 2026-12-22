@@ -6,10 +6,11 @@
         "strings": "on"
     },
     "python.defaultInterpreterPath": "C:/Users/hooho/miniconda3/python.exe",
-    "python-envs.defaultEnvManager": "ms-python.python:conda",
-    "python-envs.defaultPackageManager": "ms-python.python:conda",
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "python-envs.defaultPackageManager": "ms-python.python:pip",
     "python.analysis.typeCheckingMode": "off",
     "cSpell.enabledFileTypes": {
         "python": false
-    }
+    },
+    "python.terminal.useEnvFile": true
 }
